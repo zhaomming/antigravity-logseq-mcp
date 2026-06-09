@@ -1,8 +1,8 @@
 # Anti-Gravity Logseq MCP Skill
 
-本仓库提供了一个用于 **Anti-Gravity**（或支持 MCP 技能的 AI 编码助手）的 Logseq 自动化集成技能（Skill）。
+本仓库提供了一个用于 **Antigravity**（或支持 MCP 技能的 AI 编码助手）的 Logseq 自动化集成技能（Skill）。
 
-通过此技能，AI 助手将能**全自动检查环境、获得用户确认后安装本地 Logseq MCP 伺服器，并修改配置文件**，实现 AI 与 Logseq 笔记的低 Token 高效安全连接！
+通过此技能，AI 助手将能**全自动检查环境、获得用户确认后安装本地 Logseq MCP 服务器，并修改配置文件**，实现 AI 与 Logseq 笔记的低 Token 高效安全连接！
 
 ## 📦 包含文件
 
@@ -13,7 +13,7 @@
 如果您想让您的 AI 编码助手加载并执行本技能：
 
 1. **导入技能**：
-   * 将 `SKILL.md` 文件复制并粘贴到您的 Anti-Gravity 技能目录下（通常在全局或项目配置的 `skills/` 或 `.gemini/antigravity/skills/` 文件夹内）。
+   * 将 `SKILL.md` 文件复制并粘贴到您的 Antigravity 技能目录下（通常在全局或项目配置的 `skills/` 或 `.gemini/antigravity/skills/` 文件夹内）。
 2. **触发技能**：
    * 在聊天窗口对 AI 说：
      > “配置 Logseq MCP” 或 “连接 Logseq 笔记”
